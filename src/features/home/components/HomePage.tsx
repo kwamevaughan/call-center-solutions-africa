@@ -29,12 +29,6 @@ const HOME_YOUTUBE_EMBED_URL =
   "https://www.youtube.com/embed/h9g2ZZjUYV0?autoplay=1&mute=1&loop=1&playlist=h9g2ZZjUYV0&rel=0";
 const TEAM_STORIES_VIDEOS = [
   {
-    title: "CCSA agent story",
-    description:
-      "Meet the people behind sales engagement and high-performance CX delivery.",
-    url: "https://www.youtube.com/embed/J4ihMo5r9Z0?si=e3Z-Xiw1_SyCQ-c_",
-  },
-  {
     title: "Inside CCSA operations",
     description: "A snapshot of our client-first execution in action.",
     url: "https://www.youtube.com/embed/0BtlnCYm7KA?autoplay=1&mute=1&rel=0",
@@ -443,7 +437,7 @@ const HomePage = () => {
               delivery standards that power every client engagement.
             </p>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="mx-auto grid max-w-4xl grid-cols-1 md:grid-cols-2 gap-6">
               {TEAM_STORIES_VIDEOS.map((video, index) => (
                 <div
                   key={video.title}
